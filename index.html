@@ -1,1 +1,107 @@
 
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MORTEX GAME</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080511;color:white;
+ font-family:Arial,sans-serif;padding:18px;
+}
+header{
+ text-align:center;padding:28px 10px;
+ background:linear-gradient(135deg,#17082e,#4900a8);
+ border:1px solid #9d43ff;border-radius:20px;
+ margin-bottom:18px;
+}
+.logo{font-size:36px;font-weight:900;
+ text-shadow:0 0 18px #a34cff}
+.logo span{color:#c66aff}
+header p{color:#d5b5ff}
+.profile,.menu,.game{
+ background:#160d26;border:1px solid #59318a;
+ border-radius:17px;padding:18px;margin-bottom:15px;
+}
+.profile{display:flex;justify-content:space-between}
+.muted{color:#bda9d5}
+.balance{color:#c77aff;font-weight:bold}
+h2{font-size:21px}
+.game{
+ background:linear-gradient(120deg,#170b36,#390b71);
+ text-align:center;padding:25px;
+}
+.game h1{font-size:36px;margin:5px}
+.game p{color:#d7c3f5}
+button{
+ background:linear-gradient(90deg,#7b20e9,#bd42ff);
+ color:white;border:0;border-radius:12px;
+ padding:15px 25px;font-size:17px;
+ font-weight:bold;width:100%;
+}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{
+ background:#1c1230;border:1px solid #653b91;
+ padding:20px 10px;border-radius:15px;text-align:center
+}
+nav{
+ display:flex;justify-content:space-around;
+ background:#160d26;padding:17px 5px;
+ border-radius:18px;color:#cdaaff;
+}
+#status{color:#d6b8ff;margin-top:16px}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">MORTEX <span>GAME</span></div>
+ <p>WELCOME TO THE ARENA</p>
+</header>
+
+<div class="profile">
+ <div>
+  <b>PLAYER</b><br>
+  <span class="muted">MORTEX MEMBER</span>
+ </div>
+ <div>
+  <b>PROFILE</b><br>
+  <span class="balance">DEMO ACCOUNT</span>
+ </div>
+</div>
+
+<div class="game">
+ <h1>PVP</h1>
+ <h2>1 VS 1</h2>
+ <p>Find an opponent and compete!</p>
+ <button onclick="findPlayer()">PLAY NOW</button>
+ <div id="status"></div>
+</div>
+
+<h2>GAMES</h2>
+<div class="tiles">
+ <div class="tile">⚔️<br><b>PVP</b></div>
+ <div class="tile">🏆<br><b>RANK</b></div>
+ <div class="tile">📊<br><b>STATS</b></div>
+ <div class="tile">👤<br><b>PROFILE</b></div>
+</div>
+
+<br>
+<nav>
+ <span>⌂ HOME</span>
+ <span>🎮 GAMES</span>
+ <span>♛ RANK</span>
+ <span>👤 PROFILE</span>
+</nav>
+
+<script>
+function findPlayer(){
+ document.getElementById("status").innerText =
+ "Demo: PvP tizimi tez orada ishga tushadi!";
+}
+</script>
+</body>
+             </html>
+  
