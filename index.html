@@ -134,6 +134,24 @@ async function checkMortex() {
 checkMortex();
 </script>
  
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+<script>
+const tg = window.Telegram.WebApp;
+
+tg.ready();
+tg.expand();
+
+const telegramUser = tg.initDataUnsafe?.user;
+
+if (telegramUser) {
+  console.log("MORTEX PLAYER:", telegramUser.first_name);
+  console.log("PLAYER ID:", telegramUser.id);
+} else {
+  console.log("Telegram ichidan ochilmagan");
+}
+</script>
+ 
 </body>
 </html>
 
